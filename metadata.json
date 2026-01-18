@@ -1,0 +1,7 @@
+{
+  "name": "Sistem Jurnal KKN Terintegrasi",
+  "description": "Aplikasi pelaporan jurnal kegiatan KKN (Kuliah Kerja Nyata) yang memudahkan mahasiswa dalam mendokumentasikan laporan individu dan kelompok dengan bantuan AI untuk penyusunan narasi yang lebih profesional.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
